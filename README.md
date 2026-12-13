@@ -409,6 +409,7 @@ To maintain high security standards across development, and integrates **automat
 ## <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWUxcjhqcnZsdGd2cWY5c3FwankwYTBjbnV1bm81a3BkNTE0ajRhbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/6KirhLJyR7oMcwgJQk/giphy.gif" width="35"> Extras
 
 <div align="center">
+  <img src="https://cdn-images.tryhackme.com/public-profile/daxxtropezz/badge-dark-1c2394af8863.png" alt="daxxtropezz's TryHackMe badge." width="400">
   <a href="https://tryhackme.com/p/daxxtropezz"><img src="https://tryhackme-badges.s3.amazonaws.com/daxxtropezz.png" alt="TryHackMe" /></a><br/>
   <img src="https://raw.githubusercontent.com/Daxxtropezz/daxxtropezz/main/latest-contribution.svg">
   <table align="center" height="100%"> 
