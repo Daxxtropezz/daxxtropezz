@@ -30,6 +30,7 @@
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Daxxtropezz/daxxtropezz/main/assets/images/dark_mode_anim.svg">
       <img alt="Daxxtropezz's GitHub Profile README" src="https://raw.githubusercontent.com/Daxxtropezz/daxxtropezz/main/assets/images/light_mode_anim.svg">
     </picture>
+    <img src="https://www.gitskins.com/api/section/heatmap?username=daxxtropezz&theme=github-dark" alt="daxxtropezz contribution activity" />
     <a href="https://u8views.com/github/Daxxtropezz"><img src="https://u8views.com/api/v1/github/profiles/109214126/views/day-week-month-total-count.svg"></a>
   </a>
 </p>
@@ -406,19 +407,20 @@ To maintain high security standards across development, and integrates **automat
 
 <p align="center"> <img src="https://raw.githubusercontent.com/Daxxtropezz/daxxtropezz/main/assets/images/divider.svg" alt="Divider" /> </p>
 
-## <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWUxcjhqcnZsdGd2cWY5c3FwankwYTBjbnV1bm81a3BkNTE0ajRhbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/6KirhLJyR7oMcwgJQk/giphy.gif" width="35"> Extras
+## <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWUxcjhqcnZsdGd2cWY5c3FwankwYTBjbnV1bm81a3BkNTE0ajRhbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/6KirhLJyR7oMcwgJQk/giphy.gif" width="35"> Projects
 
 <div align="center">
   <img src="https://cdn-images.tryhackme.com/public-profile/daxxtropezz/badge-dark-1c2394af8863.png" alt="daxxtropezz's TryHackMe badge." width="400">
-  <a href="https://tryhackme.com/p/daxxtropezz"><img src="https://tryhackme-badges.s3.amazonaws.com/daxxtropezz.png" alt="TryHackMe" /></a><br/>
-  <img src="https://raw.githubusercontent.com/Daxxtropezz/daxxtropezz/main/latest-contribution.svg">
+  <img src="https://www.gitskins.com/api/section/projects?username=daxxtropezz&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109214126%3Fu%3D11975cd6a6686201abc3e5ff8ba7922ea3a90476%26v%3D4" alt="daxxtropezz projects visual" />
+  <!-- <a href="https://tryhackme.com/p/daxxtropezz"><img src="https://tryhackme-badges.s3.amazonaws.com/daxxtropezz.png" alt="TryHackMe" /></a><br/> -->
+  <!-- <img src="https://raw.githubusercontent.com/Daxxtropezz/daxxtropezz/main/latest-contribution.svg">
   <table align="center" height="100%"> 
     <tr>
       <td align="center">
         <a href="https://roadmap.sh"><img src="https://roadmap.sh/card/wide/64e3699cced78d2935368ccb?variant=dark" alt="roadmap.sh"/></a>
       </td>
     </tr>
-  </table>  
+  </table>   -->
 </div>
 
 <p align="center"> <img src="https://raw.githubusercontent.com/Daxxtropezz/daxxtropezz/main/assets/images/divider.svg" alt="Divider" /> </p>
